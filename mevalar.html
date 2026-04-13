@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Mevalar</title>
+</head>
+<body>
+
+<h2>5+ harfli mevalar</h2>
+
+<ul>
+    {% for m in mevalar %}
+        <li>{{ m }} ({{ m|length }})</li>
+    {% endfor %}
+</ul>
+
+<h3>Umumiy harflar soni: {{ yigindi }}</h3>
+
+</body>
+</html>
